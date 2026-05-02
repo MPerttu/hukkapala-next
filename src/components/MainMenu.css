@@ -1,0 +1,58 @@
+.menu-container {
+  display: flex;
+  justify-content: center;
+  padding-top: 2rem;
+  width: 100%;
+}
+
+.menu-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 550px; /* Sopiva leveys keskelle ruutua */
+  padding: 0 20px;
+}
+
+.menu-card {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 2px solid #e2e8f0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.menu-card:hover {
+  border-color: #0056a3;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.menu-icon {
+  font-size: 2.5rem;
+  margin-right: 1.5rem;
+  min-width: 50px;
+  text-align: center;
+}
+
+.menu-text-content {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.menu-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0056a3;
+  margin-bottom: 4px;
+}
+
+.menu-subtitle {
+  font-size: 0.9rem;
+  color: #64748b;
+}
